@@ -3,7 +3,7 @@
  * The IO adapter. Reads this machine, hands numbers to the pure modules in
  * src/, writes the card, and commits only when a number actually changed.
  *
- *   node scripts/stats.mjs --dry-run   read everything, write nothing, print it
+ *   node scripts/stats.mjs --dry-run   read everything, write uncommitted SVG previews, print it
  *   node scripts/stats.mjs             write, commit and push if anything moved
  *
  * Everything that decides is in src/. This file only fetches and persists.
