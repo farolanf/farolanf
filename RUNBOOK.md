@@ -11,7 +11,7 @@ For a fix in another repository, use that repository and its own verification.
 
 - **Test floor:** `npm run verify`.
 
-- **Deploy:** The profile README is served from the default branch. Land only approved public changes. The stats generator is `npm run stats`; its `npm run stats:dry` mode writes preview SVGs under `stats-dryrun/` without publishing them.
+- **Deploy:** The profile README is served from the default branch. Fixes to tests, config and scripts may land without asking the owner, once the test floor passes. Changes to the README or other profile content, including how the stats card looks or what it says, still need the owner's approval first. The stats generator is `npm run stats`; its `npm run stats:dry` mode writes preview SVGs under `stats-dryrun/` without publishing them.
 
 - **Smoke:** Run `npm run stats:dry`, inspect the preview SVGs under `stats-dryrun/`, and check README image links.
 
