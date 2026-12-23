@@ -15,6 +15,14 @@ export default defineConfig({
       reporter: ['text', 'html', 'json-summary'],
       reportsDirectory: 'coverage',
       /**
+       * A red suite must not delete the report. Vitest empties the directory on
+       * the way in and, by default, writes nothing on the way out if a test
+       * failed, so one failure reads as "this repo measures no coverage". The
+       * exit code already reports the failure. Not `clean: false`: that keeps an
+       * old report describing a commit that is no longer HEAD.
+       */
+      reportOnFailure: true,
+      /**
        * A ratchet, not a target. Each figure sits a little under what the suite
        * actually reaches, so the gate fires on a regression rather than on noise.
        *
